@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "../styles/variables.css";
+@import "../styles/themes/light.css";
+@import "../styles/themes/dark.css";
+@import "../styles/typography.css";
+@import "../styles/animations.css";
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+}
+button:enabled,
+select {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+::selection {
+  background: #c8d4ff;
+  color: #101833;
+}
+
+.surface {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow:
+    0 4px 16px -6px #1624410f,
+    0 1px 3px #16244105;
+}
+.action {
+  display: inline-flex;
+  gap: 0.55rem;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.6rem;
+  min-height: 2.6rem;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 550;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  white-space: nowrap;
+}
+.action:hover:enabled,
+a.action:hover {
+  background: var(--hover);
+}
+.action.primary {
+  background: #3956dc;
+  color: white;
+  border-color: #354fca;
+  box-shadow: 0 2px 4px #1425621c;
+}
+.action.primary:hover:enabled,
+a.action.primary:hover {
+  background: #2842c3;
+}
+.action:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.field {
+  width: 100%;
+  font-size: 0.9rem;
+  padding: 0.65rem 0.8rem;
+  line-height: 1.35;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--panel);
+  color: var(--ink);
+}
+.field:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+.field[aria-invalid="true"] {
+  border-color: var(--alert);
+}
+.icon-button {
+  display: inline-grid;
+  place-items: center;
+  height: 36px;
+  width: 36px;
+  border-radius: 9px;
+  color: var(--muted);
+}
+.icon-button:hover {
+  background: var(--hover);
+  color: var(--ink);
+}

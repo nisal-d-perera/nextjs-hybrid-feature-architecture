@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="595" viewBox="0 0 1100 595" role="img" aria-labelledby="title desc">
+  <title id="title">How GET /api/users reaches the table</title>
+  <desc id="desc">The page renders UsersPage. On a cache miss useUsers calls the feature service, then the shared fetch client, then the demo Route Handler. The validated response and tab records go into the query cache. Filtered and paginated results render in UserTable.</desc>
+  <defs>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 7 4 0 8Z" fill="#4765ce"/></marker>
+    <marker id="back" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 7 4 0 8Z" fill="#168074"/></marker>
+    <style>
+      text{font-family:"Segoe UI",Arial,sans-serif;fill:#13213f}
+      .name{font-size:21px;font-weight:600}
+      .code{font:17px Consolas,"Liberation Mono",monospace;fill:#475978}
+      .request{stroke:#4765ce;stroke-width:2.5;fill:none;marker-end:url(#tip)}
+      .response{stroke:#168074;stroke-width:2.5;fill:none;marker-end:url(#back)}
+      .label{font-size:16px;letter-spacing:1.5px;font-weight:bold}
+    </style>
+  </defs>
+  <rect width="1100" height="595" rx="20" fill="#f6f8fd"/>
+  <g class="label">
+    <text x="38" y="44" style="fill:#3551b6">READING THE DIRECTORY</text>
+    <path d="M736 38h42" class="request"/><text x="791" y="44" style="fill:#3551b6">CALL</text>
+    <path d="M887 38h42" class="response"/><text x="942" y="44" style="fill:#11685c">RESULT</text>
+  </g>
+  <g stroke="#b6c8fb" fill="#fff">
+    <rect x="36" y="75" width="282" height="108" rx="14"/>
+    <rect x="409" y="75" width="282" height="108" rx="14"/>
+    <rect x="782" y="75" width="282" height="108" rx="14"/>
+    <rect x="782" y="260" width="282" height="108" rx="14"/>
+    <rect x="409" y="260" width="282" height="108" rx="14"/>
+    <rect x="36" y="260" width="282" height="108" rx="14" fill="#19284c" stroke="#19284c"/>
+  </g>
+  <g stroke="#addbd1" fill="#e3f7f1">
+    <rect x="36" y="445" width="282" height="108" rx="14"/>
+    <rect x="409" y="445" width="282" height="108" rx="14"/>
+    <rect x="782" y="445" width="282" height="108" rx="14"/>
+  </g>
+  <g text-anchor="middle">
+    <text class="name" x="177" y="120">Route · /users</text>
+    <text class="code" x="177" y="152">page.tsx</text>
+    <text class="name" x="550" y="120">Page container</text>
+    <text class="code" x="550" y="152">UsersPage</text>
+    <text class="name" x="923" y="120">Query hook</text>
+    <text class="code" x="923" y="152">useUsers()</text>
+    <text class="name" x="923" y="305">Feature service</text>
+    <text class="code" x="923" y="337">listUsers(signal)</text>
+    <text class="name" x="550" y="305">HTTP client</text>
+    <text class="code" x="550" y="337">request("/users")</text>
+    <text class="name" x="177" y="305" style="fill:white">Demo handler</text>
+    <text class="code" x="177" y="337" style="fill:#c0ceff">GET /api/users</text>
+    <text class="name" x="177" y="490">Service validates</text>
+    <text class="code" x="177" y="522">Zod + tab records</text>
+    <text class="name" x="550" y="490">Query cache</text>
+    <text class="code" x="550" y="522">["users", "list"]</text>
+    <text class="name" x="923" y="490">Filter and paginate</text>
+    <text class="code" x="923" y="522">UserTable</text>
+  </g>
+  <path class="request" d="M318 129H402"/>
+  <path class="request" d="M691 129H775"/>
+  <path class="request" d="M923 183V253"/>
+  <path class="request" d="M782 314H698"/>
+  <path class="request" d="M409 314H325"/>
+  <path class="response" d="M177 368V438"/>
+  <path class="response" d="M318 499H402"/>
+  <path class="response" d="M691 499H775"/>
+  <text x="944" y="226" class="code">cache miss</text>
+  <text x="198" y="413" class="code">JSON</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="628" viewBox="0 0 1100 628" role="img" aria-labelledby="title desc">
+  <title id="title">Module boundaries in the Next.js starter</title>
+  <desc id="desc">App Router entry points compose features and shared UI. Each feature exposes a public interface and owns its business code. Features use shared UI, infrastructure, and common contracts. Imports point toward shared code.</desc>
+  <defs>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 7 4 0 8Z" fill="#657aa5"/></marker>
+    <style>
+      text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#19253e}
+      .title{font-size:23px;font-weight:650}
+      .body{font-size:18px;fill:#435471}
+      .path{font-size:17px;font-family:Consolas,"Liberation Mono",monospace}
+      .wire{stroke:#657aa5;stroke-width:2.4;fill:none;marker-end:url(#tip)}
+      .label{font-size:15px;letter-spacing:1.8px;font-weight:bold}
+    </style>
+  </defs>
+  <rect width="1100" height="628" rx="20" fill="#f6f8fd"/>
+  <rect x="30" y="26" width="1040" height="105" rx="15" fill="#162344"/>
+  <g transform="translate(57 67)">
+    <text class="title" style="fill:white">Next.js App Router</text>
+    <text y="33" class="path" style="fill:#bccdff">src/app</text>
+    <text x="315" class="body" style="fill:white">Pages and layouts</text>
+    <text x="315" y="33" class="path" style="fill:#bccdff">/dashboard · /users · /login</text>
+    <text x="747" class="body" style="fill:white">Route handlers</text>
+    <text x="747" y="33" class="path" style="fill:#bccdff">/api/users</text>
+  </g>
+  <path class="wire" d="M550 131V183"/>
+  <text x="571" y="163" class="path" style="fill:#415784">index.ts / server.ts</text>
+  <rect x="30" y="187" width="1040" height="188" rx="15" fill="#edf0ff" stroke="#b4bff6"/>
+  <text x="56" y="223" class="label" style="fill:#384db7">FEATURES</text>
+  <text x="1042" y="223" class="path" text-anchor="end" style="fill:#384db7">src/features</text>
+  <g fill="white" stroke="#cdd5fa">
+    <rect x="55" y="242" width="227" height="106" rx="11"/>
+    <rect x="299" y="242" width="504" height="106" rx="11"/>
+    <rect x="820" y="242" width="225" height="106" rx="11"/>
+  </g>
+  <g transform="translate(76 280)">
+    <text class="title">Auth</text>
+    <text y="35" class="body">Demo profile</text>
+    <text x="245" class="title">Users</text>
+    <text x="245" y="35" class="body">UI · hooks · services · schemas · demo API</text>
+    <text x="765" class="title">Dashboard</text>
+    <text x="765" y="35" class="body">Flow explorer</text>
+  </g>
+  <path class="wire" d="M196 375V425"/>
+  <path class="wire" d="M550 375V425"/>
+  <path class="wire" d="M904 375V425"/>
+  <g>
+    <rect x="30" y="430" width="332" height="172" rx="15" fill="#e1f6ef" stroke="#a6dacb"/>
+    <rect x="384" y="430" width="332" height="172" rx="15" fill="#fff2df" stroke="#ebd2af"/>
+    <rect x="738" y="430" width="332" height="172" rx="15" fill="#e6f2ff" stroke="#b3d1f5"/>
+  </g>
+  <g transform="translate(55 470)">
+    <text class="title" style="fill:#156453">Shared UI</text>
+    <text y="36" class="path">components · hooks</text>
+    <text y="66" class="path">providers · store</text>
+    <text y="96" class="path">styles · assets</text>
+  </g>
+  <g transform="translate(409 470)">
+    <text class="title" style="fill:#8b4c11">Shared contracts</text>
+    <text y="36" class="path">types · schemas</text>
+    <text y="66" class="path">config · constants</text>
+    <text y="96" class="path">utils</text>
+  </g>
+  <g transform="translate(763 470)">
+    <text class="title" style="fill:#1b5692">Infrastructure</text>
+    <text y="36" class="path">services · lib/api</text>
+    <text y="66" class="path">lib/storage</text>
+    <text y="96" class="path">lib/integrations</text>
+  </g>
+</svg>

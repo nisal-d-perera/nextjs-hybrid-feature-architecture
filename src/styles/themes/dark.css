@@ -1,0 +1,17 @@
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #0e1320;
+  --panel: #161e2e;
+  --ink: #eff3fc;
+  --muted: #a8b5ca;
+  --line: #303d54;
+  --primary: #a9baff;
+  --accent-soft: #243152;
+  --hover: #222e43;
+  --dot: #384665;
+  --alert: #ff99ab;
+  --good: #88eacb;
+  --good-bg: #163c38;
+  --pending: #ffdb8b;
+  --pending-bg: #44351f;
+}

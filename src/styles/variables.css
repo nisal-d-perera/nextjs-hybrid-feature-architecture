@@ -1,0 +1,12 @@
+@theme inline {
+  --font-sans: "Geist Variable", Arial, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-tint: var(--accent-soft);
+  --color-hover: var(--hover);
+  --color-alert: var(--alert);
+}

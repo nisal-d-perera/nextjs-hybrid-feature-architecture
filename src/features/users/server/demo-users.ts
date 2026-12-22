@@ -1,0 +1,70 @@
+import type { User } from "../types/user.types";
+
+export const demoUsers: User[] = [
+  {
+    id: "u1",
+    name: "Amara Silva",
+    email: "amara@example.com",
+    role: "Admin",
+    status: "Active",
+  },
+  {
+    id: "u2",
+    name: "Elliot Chen",
+    email: "elliot@example.com",
+    role: "Editor",
+    status: "Active",
+  },
+  {
+    id: "u3",
+    name: "Maya Patel",
+    email: "maya@example.com",
+    role: "Viewer",
+    status: "Invited",
+  },
+  { id: "u4", name: "Noah James", email: "noah@example.com", role: "Editor", status: "Active" },
+  {
+    id: "u5",
+    name: "Sofia Reyes",
+    email: "sofia@example.com",
+    role: "Admin",
+    status: "Active",
+  },
+  {
+    id: "u6",
+    name: "Kavindu Perera",
+    email: "kavindu@example.com",
+    role: "Viewer",
+    status: "Invited",
+  },
+  {
+    id: "u7",
+    name: "Leah Martin",
+    email: "leah@example.com",
+    role: "Viewer",
+    status: "Active",
+  },
+  { id: "u8", name: "Kai Tanaka", email: "kai@example.com", role: "Editor", status: "Active" },
+  { id: "u9", name: "Isla Wilson", email: "isla@example.com", role: "Admin", status: "Active" },
+  {
+    id: "u10",
+    name: "Daniel Park",
+    email: "daniel@example.com",
+    role: "Viewer",
+    status: "Active",
+  },
+  {
+    id: "u11",
+    name: "Anika Fernando",
+    email: "anika@example.com",
+    role: "Editor",
+    status: "Invited",
+  },
+  {
+    id: "u12",
+    name: "Yara Ibrahim",
+    email: "yara@example.com",
+    role: "Viewer",
+    status: "Active",
+  },
+];

@@ -1,0 +1,17 @@
+:root {
+  color-scheme: light;
+  --canvas: #f8f9fc;
+  --panel: #ffffff;
+  --ink: #151c30;
+  --muted: #58647a;
+  --line: #dfe4ed;
+  --primary: #3855d8;
+  --accent-soft: #eef2ff;
+  --hover: #f0f3f9;
+  --dot: #cfd7e6;
+  --alert: #b12e43;
+  --good: #117650;
+  --good-bg: #e5f7f1;
+  --pending: #8e520f;
+  --pending-bg: #fff4da;
+}

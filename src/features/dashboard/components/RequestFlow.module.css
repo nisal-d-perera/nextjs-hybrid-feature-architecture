@@ -1,0 +1,131 @@
+.explorer {
+  display: grid;
+  grid-template-columns: 47% 53%;
+  overflow: hidden;
+}
+.canvas {
+  display: grid;
+  place-items: center;
+  background-image: radial-gradient(var(--dot) 0.9px, transparent 0.9px);
+  background-size: 17px 17px;
+  background-color: var(--canvas);
+  border-right: 1px solid var(--line);
+  padding: 36px 24px;
+}
+.nodes {
+  width: min(100%, 356px);
+}
+.node {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 12px 16px 12px 12px;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  letter-spacing: -0.012em;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow:
+    0 2px 4px #1934610b,
+    0 4px 10px #19346104;
+}
+.node:hover {
+  border-color: var(--primary);
+}
+.node[aria-pressed="true"] {
+  background: var(--panel);
+  border-color: var(--primary);
+  box-shadow:
+    0 0 0 1px var(--primary),
+    0 0 0 5px color-mix(in srgb, var(--primary) 11%, transparent);
+}
+.node[aria-pressed="true"] code {
+  color: var(--primary);
+}
+.symbol {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 9px;
+}
+.arrow {
+  display: block;
+  margin: 3px auto;
+  color: #8898b4;
+}
+.description {
+  display: flex;
+  flex-direction: column;
+  padding: 36px 40px;
+  min-width: 0;
+}
+.code {
+  background: #141c30;
+  color: #e6ebfa;
+  border-radius: 12px;
+  min-width: 0;
+}
+.code pre {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.65;
+  min-height: 152px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 960px) {
+  .description {
+    padding: 28px 24px;
+  }
+  .node {
+    gap: 8px;
+    font-size: 0.84rem;
+  }
+  .node code {
+    font-size: 0.72rem;
+  }
+}
+@media (max-width: 800px) {
+  .explorer {
+    grid-template-columns: 100%;
+  }
+  .canvas {
+    padding: 24px 14px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .nodes {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .arrow,
+  .node code {
+    display: none;
+  }
+  .node {
+    justify-content: start;
+    padding: 8px;
+    font-size: 13px;
+    text-align: left;
+  }
+  .symbol {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    flex: none;
+  }
+  .symbol svg {
+    width: 16px;
+  }
+  .description {
+    padding: 24px 18px;
+  }
+  .code pre {
+    padding: 14px;
+    font-size: 12px;
+  }
+}
