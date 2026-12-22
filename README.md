@@ -42,6 +42,8 @@ Open [localhost:3000](http://localhost:3000). The included demo runs with no env
 
 ## Project map
 
+![Next.js project structure showing the responsibilities of each main folder in src](docs/images/project-structure.png)
+
 ```text
 next-architecture/
 ├── docs/images/                     Architecture diagrams and app screenshots
